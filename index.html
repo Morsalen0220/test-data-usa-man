@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>USA Sample Data Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>USA Sample Data Generator</h1>
+  <p class="subtitle">Test Data Only</p>
+
+  <div class="controls">
+    <button onclick="generateUsers(1)">Generate 1</button>
+    <button onclick="generateUsers(5)">Generate 5</button>
+    <button onclick="generateUsers(10)">Generate 10</button>
+  </div>
+
+  <div id="results"></div>
+</div>
+
+<div id="toast">Copied!</div>
+
+<footer>
+  Test data only. Not real personal or payment information.
+</footer>
+
+<script src="zip-dataset.js"></script>
+<script src="card-generator.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
